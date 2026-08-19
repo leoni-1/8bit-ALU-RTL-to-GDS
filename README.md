@@ -4,7 +4,7 @@ A complete ASIC design flow implementation of an **8-bit Arithmetic Logic Unit (
 
 ---
 
-## 1. 📌 Project Title
+## 1. Project Title
 
 # 8-Bit ALU — RTL to GDS
 
@@ -14,7 +14,7 @@ The design is implemented using **Verilog HDL** and targets the **SKY130 HD stan
 
 ---
 
-## 2. 📖 Project Overview
+## 2. Project Overview
 
 An Arithmetic Logic Unit (ALU) is a fundamental digital circuit used to perform arithmetic and logical operations.
 
